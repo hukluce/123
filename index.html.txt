@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传感器技术与应用</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f2f7ff;
+            padding: 30px 20px;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+        }
+        h1 {
+            text-align: center;
+            color: #0066cc;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+        h2 {
+            color: #333;
+            margin: 28px 0 12px 0;
+            font-size: 20px;
+            border-left: 4px solid #0066cc;
+            padding-left: 10px;
+        }
+        p {
+            color: #444;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        ul {
+            padding-left: 25px;
+            color: #444;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .card {
+            background: #e6f2ff;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+        .btn {
+            padding: 10px 20px;
+            background: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background: #0052aa;
+        }
+        #more {
+            display: none;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>传感器技术与应用</h1>
+
+        <h2>一、什么是传感器？</h2>
+        <p>传感器是一种**检测装置**，能感受到被测量的信息，并将其转换为电信号或其他可用信号，是物联网感知世界的核心部件。</p>
+        <p><b>一句话：传感器就是设备的“五官”。</b></p>
+
+        <h2>二、传感器的作用</h2>
+        <ul>
+            <li>感知物理量：温度、湿度、光照、压力、距离、气体等</li>
+            <li>将非电量转换为电信号</li>
+            <li>为系统提供数据，实现自动控制</li>
+            <li>是物联网、智能设备、工业控制的基础</li>
+        </ul>
+
+        <h2>三、常见传感器类型</h2>
+        <ul>
+            <li>温度传感器：DS18B20、NTC、热电偶</li>
+            <li>湿度传感器：DHT11、DHT22</li>
+            <li>光照传感器：BH1750</li>
+            <li>红外传感器：人体红外HC-SR501</li>
+            <li>超声波传感器：HC-SR04（测距离）</li>
+            <li>气体传感器：MQ-2（烟雾/可燃气体）</li>
+            <li>加速度传感器：MPU6050</li>
+        </ul>
+
+        <h2>四、传感器典型应用</h2>
+        <ul>
+            <li>智能家居：温湿度监测、人体感应灯</li>
+            <li>手机：距离感应、亮度自动调节</li>
+            <li>智能农业：土壤湿度、环境监测</li>
+            <li>工业设备：压力、振动、温度监控</li>
+            <li>医疗设备：心率、体温检测</li>
+        </ul>
+
+        <div class="card">
+            <p><b>核心总结：</b><br>
+            没有传感器，就没有物联网；没有传感器，就没有智能控制。
+            传感器是物理世界通往数字世界的入口。
+            </p>
+        </div>
+
+        <button class="btn" onclick="toggleMore()">查看更多知识点</button>
+
+        <div id="more">
+            <h2>五、传感器工作流程</h2>
+            <ul>
+                <li>感知 → 转换 → 放大 → 采集 → 传输 → 处理 → 控制</li>
+            </ul>
+
+            <h2>六、未来发展趋势</h2>
+            <ul>
+                <li>微型化、低功耗、智能化</li>
+                <li>多传感器融合</li>
+                <li>无线传感器网络（WSN）</li>
+                <li>AI + 传感器：智能识别与预测</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function toggleMore() {
+            let m = document.getElementById("more");
+            m.style.display = m.style.display === "none" ? "block" : "none";
+        }
+    </script>
+</body>
+</html>
